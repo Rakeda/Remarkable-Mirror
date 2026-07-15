@@ -1,0 +1,22 @@
+{
+  "name": "remarkable-mirror",
+  "version": "1.0.0",
+  "description": "Live-mirror and remotely control a reMarkable 2 tablet from the browser over SSH — no software installed on the tablet.",
+  "type": "module",
+  "bin": {
+    "remarkable-mirror": "remote-stream.mjs"
+  },
+  "scripts": {
+    "start": "node remote-stream.mjs"
+  },
+  "keywords": [
+    "remarkable",
+    "remarkable2",
+    "screen-mirror",
+    "vnc",
+    "ssh",
+    "framebuffer",
+    "e-ink"
+  ],
+  "license": "MIT"
+}
